@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Exit</title>
+    <link rel="stylesheet" href="exit.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚗 Vehicle Exit</h1>
+
+    <input type="text" id="vehicleNo" list="vehicleList" placeholder="Enter Vehicle Number">
+      <datalist id="vehicleList">
+        <option value="TN49AB1234"></option>
+        <option value="TN68CD5678"></option>
+        <option value="TN22EF9876"></option>
+        <option value="TN10GH1111"></option>
+        <option value="TN09JK2222"></option>
+    </datalist>
+
+
+    <br><br>
+
+    <button onclick="exitVehicle()">Exit</button>
+
+    <div id="result"></div>
+
+    <br>
+
+    <button onclick="window.location.href='search.html'" class="back-btn">
+        Search Vehicle
+    </button>
+
+</div>
+<br><br>
+
+<script src="exit.js"></script>
+
+</body>
+</html>

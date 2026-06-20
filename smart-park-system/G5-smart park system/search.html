@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Vehicle</title>
+    <link rel="stylesheet" href="search.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 Search Vehicle</h1>
+
+        <input type="text" id="vehicleNo" list="vehicleList" placeholder="Enter Vehicle Number">
+        <datalist id="vehicleList">
+            <option value="TN49AB1234"></option>
+            <option value="TN68CD5678"></option>
+            <option value="TN22EF9876"></option>
+            <option value="TN10GH1111"></option>
+            <option value="TN09JK2222"></option>
+        </datalist>
+        <br><br>
+        <button onclick="searchVehicle()">Search</button>
+        <br><br>
+        <div id="result"></div>
+        <br>
+        <button class="back-btn" onclick="window.location.href='final.html'">📞 Contact Us</button>
+    </div>
+    <script src="search.js"></script>
+    
+</body>
+</html>

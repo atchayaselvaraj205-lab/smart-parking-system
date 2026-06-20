@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Vehicle Entry</title>
+
+<link rel="stylesheet" href="vehicle.css">
+
+</head>
+
+<body>
+
+
+<header>
+    🚗 Vehicle Entry
+</header>
+
+
+<div class="container">
+
+
+<!-- Tabs -->
+
+<div class="tabs">
+
+<button id="addTab" class="active" onclick="showAdd()">
+ADD VEHICLE
+</button>
+
+<button id="receiptTab" onclick="showReceipt()">
+RECEIPT
+</button>
+
+</div>
+
+
+
+<!-- ADD VEHICLE PAGE -->
+
+<div id="addPage" class="card">
+
+
+<h2>Add New Vehicle</h2>
+
+
+<div class="form-grid">
+
+
+<div>
+<label>Vehicle Number</label>
+<input id="vehicleNumber" placeholder="TN 03 MF 4477">
+</div>
+
+
+
+<div>
+<label>Owner Name</label>
+<input id="ownerName" placeholder="Owner Name">
+</div>
+
+
+
+<div>
+<label>Vehicle Type</label>
+
+<select id="vehicleType">
+
+<option value="">Select Type</option>
+<option value="Cycle">Cycle</option>
+<option value="Car / SUV">Car / SUV</option>
+<option value="Two Wheeler">Two Wheeler</option>
+<option value="Heavy Duty Truck">Heavy Duty Truck</option>
+
+</select>
+
+</div>
+
+
+
+
+<div>
+<label>Parking Fee</label>
+
+<select id="parkingFee">
+
+<option value="">Select Amount</option>
+<option value="10">₹10.00</option>
+<option value="50">₹50.00</option>
+<option value="100">₹100.00</option>
+<option value="150">₹150.00</option>
+
+</select>
+
+</div>
+
+
+</div>
+
+
+
+<button class="submit-btn" onclick="addVehicle()">
+Submit Vehicle
+</button>
+
+
+
+</div>
+
+
+
+
+
+<!-- RECEIPT PAGE -->
+
+
+<div id="receiptPage" class="hidden">
+
+
+<div class="card receipt-card">
+
+
+<h2>
+Parking Receipt Summary
+</h2>
+
+
+<p class="small">
+Last entry processed in current session
+</p>
+
+
+
+<hr>
+
+
+<div class="receipt-grid">
+
+
+<div class="info-box">
+
+<span>OWNER NAME</span>
+
+<h3 id="rOwner">
+-
+</h3>
+
+</div>
+
+
+
+
+<div class="info-box">
+
+<span>VEHICLE NUMBER</span>
+
+<h3 id="rNumber">
+-
+</h3>
+
+</div>
+
+
+
+
+<div class="amount-box">
+
+<span>PARKING AMOUNT</span>
+
+<h2 id="rAmount">
+₹0.00
+</h2>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- RATE TABLE -->
+
+
+<div class="card">
+
+
+<h3>
+STANDARD PARKING RATES
+</h3>
+
+
+
+<table>
+
+
+<tr>
+<th>VEHICLE TYPE</th>
+<th>RATE</th>
+</tr>
+
+
+<tr>
+<td>Cycle</td>
+<td>₹10.00</td>
+</tr>
+
+
+<tr>
+<td>Car / SUV</td>
+<td>₹100.00</td>
+</tr>
+
+
+<tr>
+<td>Two Wheeler</td>
+<td>₹50.00</td>
+</tr>
+
+
+<tr>
+<td>Heavy Duty Truck</td>
+<td>₹150.00</td>
+</tr>
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+<!-- RECENT -->
+
+
+<div class="card">
+
+
+<h3>
+Recently Added
+</h3>
+
+
+<div id="recentList">
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
